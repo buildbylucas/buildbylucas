@@ -9,7 +9,7 @@
   <a href="https://www.deviantart.com/kirokaze/art/Chill-Breeze-825400458"><img src="assets/art-en.svg" alt="Art: Chill Breeze, by kirokaze" /></a>
 </p>
 
-Building data platforms and other little things.
+## Building data platforms and other little things
 
 ### What I do
 
