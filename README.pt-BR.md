@@ -16,7 +16,7 @@
 - **Plataforma:** arquitetura e self-service para as áreas de negócio
 - **Pipelines:** coleta (bancos, APIs, arquivos e web), transformação e entrega
 - **Modelagem:** camadas, histórico e métricas
-- **DataOps:** CI/CD, testes automáticos, orquestração e observabilidade
+- **DataOps:** CI/CD, testes, orquestração e observabilidade
 - **Governança:** qualidade, linhagem, controle de acesso e dados sensíveis
 - **Dados financeiros:** pagamentos, crédito, conciliação e contabilidade
 - **Apps e sites:** front-end e back-end
