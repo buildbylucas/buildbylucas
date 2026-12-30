@@ -16,6 +16,7 @@
 - **Platform:** architecture and self-service for business teams
 - **Pipelines:** collection (databases, APIs, files and the web), transformation and delivery
 - **Modeling:** layers, history and metrics
+- **Analytics:** reports, dashboards and KPIs
 - **DataOps:** CI/CD, tests, orchestration and observability
 - **Governance:** quality, lineage, access control and sensitive data
 - **Financial data:** payments, credit, reconciliation and accounting
